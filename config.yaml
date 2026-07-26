@@ -1,0 +1,20 @@
+# 票务平台
+platform: bilibili
+
+# 请替换为实际的 Bilibili 会员购票务链接
+url: ""
+
+# 目标场次文字，需要与页面展示内容匹配
+session: "8月5日 16:00 两个BO3"
+
+# 票档按优先级从高到低排列
+tickets:
+  - "内场B1区"
+  - "内场A1区"
+  - "看台A1区"
+
+# 购买数量
+quantity: 2
+
+# 开售时间，格式：YYYY-MM-DD HH:MM:SS
+sale_time: "2026-07-27 10:00:00"
